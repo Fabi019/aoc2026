@@ -1,0 +1,19 @@
+[package]
+name = "aoc2026"
+version = "0.1.0"
+edition = "2024"
+
+[[bench]]
+name = "bench"
+harness = false
+
+[dependencies]
+mimalloc = { version = "*", default-features = false }
+
+[dev-dependencies]
+criterion = "0.8"
+
+[profile.release]
+debug = true
+lto = "thin"
+panic = "abort"
