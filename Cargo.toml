@@ -7,8 +7,13 @@ edition = "2024"
 name = "bench"
 harness = false
 
+[[bin]]
+name = "day07"
+required-features = ["good_lp"]
+
 [dependencies]
 mimalloc = { version = "*", default-features = false }
+good_lp = { version = "*", features = ["microlp"], default-features = false, optional = true }
 
 [dev-dependencies]
 criterion = "0.8"
